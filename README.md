@@ -1,3 +1,6 @@
+<!-- moved-to-skills -->
+> **This repository has moved.** The skill now lives in [`amrtawfik160/skills`](https://github.com/amrtawfik160/skills/tree/main/skills/product-demo-video). This repository is archived and no longer updated. Install with `npx skills add amrtawfik160/skills --skill product-demo-video`.
+
 # product-demo-video
 
 ![A few seconds of a demo made with this skill: a cursor clicks into a prompt box, a request is typed in word by word with a zoom on the box, and a caption appears](docs/demo.gif)
